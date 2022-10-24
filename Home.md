@@ -1,10 +1,9 @@
-# Studieteknik
+## Studieteknik
 
-### Målpind : [Se målpinde](wiki/målpind)
+#### Målpind : [Se målpinde](wiki/målpind)
 
-### Markdown : [Tutorial](https://www.markdowntutorial.com/)
+#### Markdown : [Tutorial](https://www.markdowntutorial.com/)
 
-### Markdown Screenshots: 
  * [Screenshot 1](wiki/Screenshot_1)
  * [Screenshot 2](wiki/Screenshot_2)
  * [Screenshot 3](wiki/Screenshot_3)
@@ -12,3 +11,5 @@
  * [Screenshot 5](wiki/Screenshot_5)
  * [Screenshot 6](wiki/Screenshot_6)
  * [Screenshot 7](wiki/Screenshot_7)
+
+#### [My board](/projects/1)
