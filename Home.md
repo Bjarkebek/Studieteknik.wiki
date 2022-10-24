@@ -12,4 +12,4 @@
  * [Screenshot 6](wiki/Screenshot_6)
  * [Screenshot 7](wiki/Screenshot_7)
 
-#### [My board](/projects/1)
+#### [My board](/users/Bjarkebek/projects/1)
