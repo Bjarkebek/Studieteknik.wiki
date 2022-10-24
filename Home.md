@@ -1,5 +1,5 @@
-# Studieteknikg
+# Studieteknik
 
-### Målpind : Se målpind
+### Målpind : [Se målpind](wiki/målpind)
 
 ### Mark  Down : Tutorial
