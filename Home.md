@@ -5,10 +5,10 @@
 ### Markdown : [Tutorial](https://www.markdowntutorial.com/)
 
 ### Markdown Screenshots: 
- * [Screenshot 1]
- * [Screenshot 2]
- * [Screenshot 3]
- * [Screenshot 4]
- * [Screenshot 5]
- * [Screenshot 6]
- * [Screenshot 7]
+ * [Screenshot 1](wiki/Screenshot_1)
+ * [Screenshot 2](wiki/Screenshot_2)
+ * [Screenshot 3](wiki/Screenshot_3)
+ * [Screenshot 4](wiki/Screenshot_4)
+ * [Screenshot 5](wiki/Screenshot_5)
+ * [Screenshot 6](wiki/Screenshot_6)
+ * [Screenshot 7](wiki/Screenshot_7)
