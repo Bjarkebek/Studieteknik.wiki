@@ -1,1 +1,6 @@
-lorem ipsum osv....
+**User story:**  
+1. Åbn programmet
+2. Log ind
+3. Vælg mellem hvad du vil søge efter (fag, lærer eller elev)  
+4. Derefter skriv det fag/lærer/elev ud i fulde for at vælge dem
+5.
