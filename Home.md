@@ -13,3 +13,6 @@
  * [Screenshot 7](wiki/Screenshot_7)
 
 #### [My board](/users/Bjarkebek/projects/1)
+
+#### Softwareudviklingsmodel:
+ * [link](/softwareudviklingsmodel)
