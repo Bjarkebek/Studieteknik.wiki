@@ -15,7 +15,7 @@
 #### [My board](/users/Bjarkebek/projects/1)
 
 #### Softwareudviklingsmodel:
- * [link](/softwareudviklingsmodel)
+ * [link](wiki/softwareudviklingsmodel)
 
 #### Userstories for søgemaskinen for H3 hovedforløb:
- * [link](/userstory)
+ * [link](wiki/userstory)
