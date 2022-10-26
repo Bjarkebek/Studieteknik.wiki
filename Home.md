@@ -17,5 +17,5 @@
 #### Softwareudviklingsmodel:
  * [link](/softwareudviklingsmodel)
 
-#### userstories for søgemaskinen for H3 hovedforløb:
+#### Userstories for søgemaskinen for H3 hovedforløb:
  * [link](/userstory)
