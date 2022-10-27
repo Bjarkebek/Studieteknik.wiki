@@ -20,5 +20,10 @@
 #### Userstory for søgemaskinen for H3 hovedforløb (dag 3):
  * [link](wiki/userstory)
 
-#### Usecase (dag 4):
+### Dag 4
+
+#### Usecase:
  * [link](wiki/usecase)
+
+#### Design:
+ * [link](wiki/design)
