@@ -1,5 +1,7 @@
 ## Studieteknik
 
+### Dag 1
+
 #### Målpind : [Se målpinde](wiki/målpind)
 
 #### Markdown : [Tutorial](https://www.markdowntutorial.com/)
@@ -14,12 +16,16 @@
 
 #### [My board](/users/Bjarkebek/projects/1)
 
+***
+### Dag 3
+
 #### Softwareudviklingsmodel:
  * [link](wiki/softwareudviklingsmodel)
 
 #### Userstory for søgemaskinen for H3 hovedforløb (dag 3):
  * [link](wiki/userstory)
 
+***
 ### Dag 4
 
 #### Usecase:
