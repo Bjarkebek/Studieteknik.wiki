@@ -17,5 +17,8 @@
 #### Softwareudviklingsmodel:
  * [link](wiki/softwareudviklingsmodel)
 
-#### Userstories for søgemaskinen for H3 hovedforløb:
+#### Userstory for søgemaskinen for H3 hovedforløb (dag 3):
  * [link](wiki/userstory)
+
+#### Usecase (dag 4):
+ * [link](wiki/usecase)
