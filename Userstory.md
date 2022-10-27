@@ -1,6 +1,5 @@
 **User story:**  
-1. Åbn programmet
-3. Vælg mellem hvad du vil søge efter (fag, lærer eller elev)  
-4. Derefter skriv det fag/lærer/elev ud i fulde for at vælge dem
-5. Læs informationen iguess
-6. Gentag
+1. Bruger åbner programmet
+2. Bruger vælger mellem hvad der skal søges efter (fag, lærer eller elev)  
+3. Bruger udskriver i fulde faget/læreren/eleven for at vælge dem
+4. Information dukker op - DONE
