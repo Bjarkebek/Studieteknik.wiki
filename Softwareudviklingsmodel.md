@@ -8,6 +8,6 @@ _2. Et stort gamingfirma skal udvikle et nyt spil til spillemarkedet som firmaet
 
 ***
 
-_3. Firmaet skal udvikle en app som en udvalgt gruppe af befolkningen skal andvende. Firmaet afgører selv design,  _
+_3. Firmaet skal udvikle en app som en udvalgt gruppe af befolkningen skal andvende. Firmaet afgører selv design,_
 _hvor brugeren bare selv må lære at bruge appen gennem en serie af vejledninger. (f.eks. itsLearning applikation)_
  > **Vandfaldsmodellen** virker bedst her, da "kunden" (befolkningsgruppe) ikke kan inkluderes nemt, og målet alligevel er at det er firmaet der afgør designet
